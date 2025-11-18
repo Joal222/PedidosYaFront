@@ -1,0 +1,32 @@
+/* Footer.css */
+
+.MDBFooter {
+    background-color: #ff5722; /* Color de fondo del footer */
+  }
+  
+  .MDBFooter .text-uppercase {
+    font-weight: 600;
+    color: #ffffff;
+  }
+  
+  .MDBFooter .list-unstyled li {
+    margin-bottom: 10px;
+  }
+  
+  .MDBFooter .list-unstyled a {
+    color: #ffffff;
+    text-decoration: none;
+  }
+  
+  .MDBFooter .list-unstyled a:hover {
+    text-decoration: underline;
+  }
+  
+  .MDBFooter .d-flex a {
+    color: #ffffff;
+  }
+  
+  .MDBFooter .d-flex a:hover {
+    color: #ffccbc;
+  }
+  
